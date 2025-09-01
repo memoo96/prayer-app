@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Tajawal", sans-serif;
+}
+
+html {
+  direction: rtl; 
+}
+
+#main {
+  background: url('assets/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+#main .content {
+  width: 450px;
+  background-color: #332a224e;
+  padding: 30px 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 1px 3px 10px #00000085;
+  margin-right: 5%;
+  border-radius: 10px;
+}
+
+#main .content .top-sec {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #d7d7d74e;
+  margin-bottom: 40px;
+}
+
+#main .content .top-sec h3 {
+  font-size: 18px;
+  color: #FFF;
+}
+
+#main .content .top-sec select {
+  width: 250px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  box-shadow: 1px 6px 10px #00000040;
+  background-color: #a96531;
+  padding: 4px 10px;
+  color: #FFF;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+#main .content .top-sec .date h4 {
+  font-size: 18px;
+  color: #FFF;
+  margin-top: 5px;
+}
+
+#main .prayer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+  background-color: #503017;
+  margin-bottom: 20px;
+  color: #FFF;
+  border-radius: 5px;
+  font-size: 18px;
+  box-shadow: 1px 6px 10px #00000040;
+}
+
+#main .prayer:last-of-type {
+  margin-bottom: 0;
+}
